@@ -7,3 +7,7 @@ Lernplaner: Übungsprojekt für Git im Taem. Alle Dateien sind Markdown, es gibt
 - docs/anforderungen.md
 - docs/roadmap.md
 - docs/kennzahlen.md
+
+## Status
+
+Dieses Projekt befindet sich im Aufbau.
