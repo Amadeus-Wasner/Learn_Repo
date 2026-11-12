@@ -12,7 +12,7 @@ Siehe auch: [Anforderungen](anforderung.md)
 
 ## Q3
 
-- Fortschrittsanzeige (A3)
+- Fortschrittsanzeige (A3) und Statistik
 
 ## Q4
 
