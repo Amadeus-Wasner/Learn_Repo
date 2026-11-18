@@ -16,4 +16,4 @@ Siehe auch: [Anforderungen](anforderung.md)
 
 ## Q4
 
-- Teilen (A4)
+- Teilen mit Freunden (A4)
