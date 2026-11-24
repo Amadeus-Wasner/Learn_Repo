@@ -1,6 +1,6 @@
 # Mein Test Repo
 
-Lernplaner: Übungsprojekt für Git im Taem. Alle Dateien sind Markdown, es gibt keinen echten Code.
+Lernplaner: Übungsprojekt für Git im Team. Alle Dateien sind Markdown, es gibt keinen echten Code.
 
 ## Inhalt
 
